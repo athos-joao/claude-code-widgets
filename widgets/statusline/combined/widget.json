@@ -1,0 +1,17 @@
+{
+  "name": "combined",
+  "type": "statusline",
+  "description": "Compõe até 8 statuslines numa linha só, juntos por ' · '.",
+  "entrypoint": "statusline.sh",
+  "stack": "bash",
+  "dependencies": [],
+  "widgets": [
+    "account",
+    "context-usage",
+    "rate-limits",
+    "session-cost",
+    "git-context",
+    "clock"
+  ],
+  "author": "athos.joao"
+}

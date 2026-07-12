@@ -1,0 +1,7 @@
+{
+  "//": "Exemplo de configuração. Copie para ~/.claude/settings.json e ajuste o caminho absoluto, ou use scripts/install.sh.",
+  "statusLine": {
+    "type": "command",
+    "command": "/Users/athos.joao/projects/claude-widgets/widgets/statusline/git-context/statusline.sh"
+  }
+}

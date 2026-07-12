@@ -1,0 +1,9 @@
+{
+  "name": "git-context",
+  "type": "statusline",
+  "description": "Mostra modelo, diretório atual e branch/estado do git em uma linha.",
+  "entrypoint": "statusline.sh",
+  "stack": "bash",
+  "dependencies": ["git"],
+  "author": "athos.joao"
+}

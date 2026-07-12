@@ -1,0 +1,9 @@
+{
+  "name": "context-usage",
+  "type": "statusline",
+  "description": "Uso da janela de contexto: tokens usados / janela do modelo (%).",
+  "entrypoint": "statusline.sh",
+  "stack": "bash",
+  "dependencies": ["jq"],
+  "author": "athos.joao"
+}

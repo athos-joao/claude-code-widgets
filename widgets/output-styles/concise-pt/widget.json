@@ -1,0 +1,9 @@
+{
+  "name": "concise-pt",
+  "type": "output-style",
+  "description": "Respostas diretas e enxutas, em português, sem preâmbulos.",
+  "entrypoint": "concise-pt.md",
+  "stack": "markdown",
+  "dependencies": [],
+  "author": "athos.joao"
+}

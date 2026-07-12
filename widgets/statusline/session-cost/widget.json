@@ -1,0 +1,9 @@
+{
+  "name": "session-cost",
+  "type": "statusline",
+  "description": "Custo estimado da sessão em USD, somando tokens por modelo.",
+  "entrypoint": "statusline.sh",
+  "stack": "bash",
+  "dependencies": ["jq"],
+  "author": "athos.joao"
+}

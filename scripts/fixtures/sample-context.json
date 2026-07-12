@@ -1,0 +1,18 @@
+{
+  "hook_event_name": "Status",
+  "session_id": "00000000-0000-0000-0000-000000000000",
+  "transcript_path": "/tmp/transcript.jsonl",
+  "cwd": "/Users/athos.joao/projects/claude-widgets",
+  "model": {
+    "id": "claude-opus-4-8",
+    "display_name": "Opus 4.8"
+  },
+  "workspace": {
+    "current_dir": "/Users/athos.joao/projects/claude-widgets",
+    "project_dir": "/Users/athos.joao/projects/claude-widgets"
+  },
+  "version": "2.0.0",
+  "output_style": {
+    "name": "default"
+  }
+}

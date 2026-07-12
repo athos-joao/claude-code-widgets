@@ -1,0 +1,14 @@
+{
+  "//": "Preços por 1M de tokens (USD). cache_write = input*1.25 (TTL 5m), cache_read = input*0.1. Fonte: skill claude-api (cache: 2026-06). Atualize aqui e ambos os widgets refletem.",
+  "models": {
+    "claude-fable-5":   { "input": 10, "output": 50, "context": 1000000 },
+    "claude-mythos-5":  { "input": 10, "output": 50, "context": 1000000 },
+    "claude-opus-4-8":  { "input": 5,  "output": 25, "context": 1000000 },
+    "claude-opus-4-7":  { "input": 5,  "output": 25, "context": 1000000 },
+    "claude-opus-4-6":  { "input": 5,  "output": 25, "context": 1000000 },
+    "claude-sonnet-5":  { "input": 3,  "output": 15, "context": 1000000 },
+    "claude-sonnet-4-6":{ "input": 3,  "output": 15, "context": 1000000 },
+    "claude-haiku-4-5": { "input": 1,  "output": 5,  "context": 200000 }
+  },
+  "default": { "input": 5, "output": 25, "context": 1000000 }
+}

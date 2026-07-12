@@ -1,0 +1,10 @@
+{
+  "hook_event_name": "Status",
+  "cwd": ".",
+  "model": { "id": "claude-opus-4-8", "display_name": "Opus 4.8" },
+  "workspace": { "current_dir": ".", "project_dir": "." },
+  "rate_limits": {
+    "five_hour":  { "used_percentage": 7,   "resets_at": 1783404000 },
+    "seven_day":  { "used_percentage": 15,  "resets_at": 1783587600 }
+  }
+}

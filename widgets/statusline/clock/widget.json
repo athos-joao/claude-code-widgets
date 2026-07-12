@@ -1,0 +1,9 @@
+{
+  "name": "clock",
+  "type": "statusline",
+  "description": "Relógio local no formato HH:MM.",
+  "entrypoint": "statusline.sh",
+  "stack": "bash",
+  "dependencies": [],
+  "author": "athos.joao"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "rate-limits",
+  "type": "statusline",
+  "description": "Uso do limite da assinatura: janela de 5h e semanal (%), do /status.",
+  "entrypoint": "statusline.sh",
+  "stack": "bash",
+  "dependencies": ["jq"],
+  "author": "athos.joao"
+}

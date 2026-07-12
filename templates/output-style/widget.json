@@ -1,0 +1,9 @@
+{
+  "name": "CHANGE-ME",
+  "type": "output-style",
+  "description": "Descreva em uma linha o estilo de resposta.",
+  "entrypoint": "style.md",
+  "stack": "markdown",
+  "dependencies": [],
+  "author": ""
+}

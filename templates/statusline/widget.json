@@ -1,0 +1,9 @@
+{
+  "name": "CHANGE-ME",
+  "type": "statusline",
+  "description": "Descreva em uma linha o que este statusline mostra.",
+  "entrypoint": "statusline.sh",
+  "stack": "bash",
+  "dependencies": [],
+  "author": ""
+}
