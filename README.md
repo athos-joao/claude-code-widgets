@@ -35,6 +35,71 @@ claude-widgets/
 └── .claude/               # config de exemplo (não instala nada sozinho)
 ```
 
+## Instalação
+
+### Pré-requisitos
+
+- **bash** e **git** (já presentes em macOS/Linux).
+- **jq** — necessário para os widgets `context-usage`, `session-cost`,
+  `rate-limits`, `account` e para o `compose.sh`.
+  - macOS: `brew install jq` · Debian/Ubuntu: `sudo apt install jq`
+- **Claude Code** — os statuslines só renderizam dentro de uma sessão do Code.
+
+### 1. Clonar e preparar
+
+```bash
+git clone https://github.com/athos-joao/claude-code-widgets.git
+cd claude-code-widgets
+
+# Dá permissão de execução aos scripts (necessário após o clone)
+chmod +x scripts/*.sh widgets/statusline/*/statusline.sh
+```
+
+### 2a. Instalar manualmente
+
+Escolha e monte sua linha de status com o montador interativo:
+
+```bash
+scripts/compose.sh          # lista os widgets, você escolhe até 8, vê a prévia e instala
+```
+
+Ou instale um widget/combinação direto:
+
+```bash
+scripts/install.sh widgets/statusline/combined    # o composto (edite combined/widget.json antes)
+scripts/install.sh widgets/statusline/git-context # um widget isolado
+```
+
+O `install.sh` faz **backup** do seu `~/.claude/settings.json` e aponta a chave
+`statusLine` para o script escolhido. **Reinicie a sessão do Claude Code** para
+ele carregar a mudança.
+
+> Só **um** statusline fica ativo por vez. Para ver vários ao mesmo tempo, use o
+> `combined` (junta até 8 numa linha).
+
+### 2b. Instalar pelo Claude Code (prompt sugerido)
+
+Se preferir não mexer no terminal, abra o Claude Code **dentro da pasta clonada**
+e cole algo como:
+
+> Este repositório tem widgets de statusline para o Claude Code (veja o README).
+> Torne os scripts executáveis, monte uma linha de status combinando os widgets
+> `account`, `git-context`, `rate-limits` e `clock` (nessa ordem) editando
+> `widgets/statusline/combined/widget.json`, e instale o `combined` no meu
+> `settings.json` usando `scripts/install.sh` (com backup). No fim, me diga que
+> preciso reiniciar a sessão para ver a mudança.
+
+Ajuste a lista de widgets ao seu gosto. Os disponíveis estão na
+[estrutura do repositório](#estrutura-do-repositório).
+
+### Output styles
+
+Instale um estilo de resposta (ex.: `concise-pt`) e ative com `/output-style`:
+
+```bash
+scripts/install.sh widgets/output-styles/concise-pt
+```
+
 ## Fluxo de desenvolvimento
 
 1. **Criar** — copie um template de `templates/` para `widgets/<tipo>/<nome>/`.
