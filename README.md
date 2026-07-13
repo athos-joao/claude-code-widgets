@@ -128,6 +128,29 @@ Instale um estilo de resposta (ex.: `concise-pt`) e ative com `/output-style`:
 scripts/install.sh widgets/output-styles/concise-pt
 ```
 
+## Compatibilidade (terminal e IDEs)
+
+Os statuslines renderizam onde a interface do Claude Code (o CLI) aparece.
+Regra prática: **rodou no terminal, funciona.**
+
+| Ambiente                              | Statuslines | Output styles |
+| ------------------------------------- | :---------: | :-----------: |
+| Terminal (CLI standalone)             | ✅          | ✅            |
+| **JetBrains** (IntelliJ, PyCharm, …)  | ✅          | ✅            |
+| **VS Code — modo terminal**           | ✅          | ✅            |
+| **VS Code — painel gráfico** (padrão) | ❌          | ⚠️            |
+
+- **JetBrains** roda o `claude` CLI real no terminal integrado — tudo do
+  `settings.json` (statusLine, hooks, output styles) vale normalmente.
+- **VS Code** é híbrido: o painel de chat gráfico usa uma cópia embutida do CLI
+  com UI própria e **não mostra o statusLine**
+  ([feature request aberto](https://github.com/anthropics/claude-code/issues/55643)).
+  Ative o **modo terminal** (`"claudeCode.useTerminal": true` nas settings do
+  VS Code), ou rode `claude` no terminal integrado, e os widgets funcionam igual.
+- **Output styles** mudam o comportamento do modelo (idioma, concisão) via
+  prompt; funcionam no terminal e no JetBrains. No painel nativo do VS Code a
+  documentação indica que não são aplicados.
+
 ## Fluxo de desenvolvimento
 
 1. **Criar** — copie um template de `templates/` para `widgets/<tipo>/<nome>/`.
