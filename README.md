@@ -92,6 +92,34 @@ e cole algo como:
 Ajuste a lista de widgets ao seu gosto. Os disponíveis estão na
 [estrutura do repositório](#estrutura-do-repositório).
 
+### Windows
+
+Os widgets são scripts **bash**, então precisam de um ambiente POSIX. **Por
+enquanto, recomendamos o WSL** (Windows Subsystem for Linux) — é o caminho com
+menos atrito e funciona exatamente como no Linux.
+
+```powershell
+wsl --install     # instala o WSL 2 + Ubuntu (reinicie se pedir)
+```
+
+Depois, **dentro do Ubuntu (WSL)**:
+
+```bash
+sudo apt update && sudo apt install -y jq git
+git clone https://github.com/athos-joao/claude-code-widgets.git
+cd claude-code-widgets
+chmod +x scripts/*.sh widgets/statusline/*/statusline.sh
+scripts/compose.sh
+```
+
+Rode o **Claude Code dentro do WSL** para os widgets renderizarem.
+
+> Também dá para usar no Windows nativo com o [Git for Windows](https://git-scm.com/downloads/win)
+> — ele fornece o Git Bash, que o Code usa para executar o `statusLine` — mais o
+> `jq` instalado à parte. Há detalhes de caminho (use barras normais,
+> `/c/Users/...`, ou `~`, nunca `C:\...`). Deixamos esse caminho para uma
+> iteração futura; por ora, **WSL**.
+
 ### Output styles
 
 Instale um estilo de resposta (ex.: `concise-pt`) e ative com `/output-style`:
